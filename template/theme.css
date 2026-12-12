@@ -1,0 +1,124 @@
+/* $name for Jellyfin */
+/* by @hridyansx */
+
+:root {
+  --jf-palette-common-white: $text;
+  --jf-palette-common-black: $base;
+  --jf-palette-background-default: $base;
+  --jf-palette-background-paper: $surface;
+  --jf-palette-background-defaultChannel: $(25 23 36|35 33 54|250 244 237);
+  --jf-palette-background-paperChannel: $(31 29 46|42 39 63|255 250 243);
+
+  --jf-palette-AppBar-defaultBg: $surface;
+  --jf-palette-AppBar-darkBg: $surface;
+  --jf-palette-AppBar-darkColor: $text;
+
+  --jf-palette-primary-main: $rose;
+  --jf-palette-primary-light: $rose;
+  --jf-palette-primary-dark: $rose;
+  --jf-palette-primary-contrastText: $base;
+  --jf-palette-primary-mainChannel: $(235 188 186|234 154 151|215 130 126);
+
+  --jf-palette-secondary-main: $iris;
+  --jf-palette-secondary-light: $iris;
+  --jf-palette-secondary-dark: $iris;
+  --jf-palette-secondary-contrastText: $base;
+  --jf-palette-secondary-mainChannel: $(196 167 231|196 167 231|144 122 169);
+
+  --jf-palette-text-primary: $text;
+  --jf-palette-text-secondary: $subtle;
+  --jf-palette-text-disabled: $muted;
+  --jf-palette-text-icon: $subtle;
+  --jf-palette-text-primaryChannel: $(224 222 244|224 222 244|87 82 121);
+  --jf-palette-text-secondaryChannel: $(144 140 170|144 140 170|121 117 147);
+  --jf-palette-divider: $highlightMed;
+  --jf-palette-dividerChannel: $(64 61 82|68 65 90|223 218 217);
+
+  --jf-palette-action-active: $rose;
+  --jf-palette-action-hover: $overlay/70;
+  --jf-palette-action-selected: $overlay;
+  --jf-palette-action-focus: $overlay/80;
+  --jf-palette-action-disabled: $muted/50;
+  --jf-palette-action-disabledBackground: $overlay/40;
+  --jf-palette-action-activeChannel: $(235 188 186|234 154 151|215 130 126);
+  --jf-palette-action-selectedChannel: $(38 35 58|57 53 82|242 233 225);
+
+  --jf-palette-FilledInput-bg: $overlay;
+  --jf-palette-FilledInput-hoverBg: $highlightMed;
+  --jf-palette-FilledInput-disabledBg: $overlay/50;
+  --jf-palette-SnackbarContent-bg: $overlay;
+  --jf-palette-SnackbarContent-color: $text;
+  --jf-palette-Tooltip-bg: $overlay;
+
+  --jf-palette-error-main: $love;
+  --jf-palette-error-light: $love;
+  --jf-palette-error-dark: $love;
+  --jf-palette-error-contrastText: $base;
+  --jf-palette-warning-main: $gold;
+  --jf-palette-warning-contrastText: $base;
+  --jf-palette-info-main: $foam;
+  --jf-palette-info-contrastText: $base;
+  --jf-palette-success-main: $pine;
+  --jf-palette-success-contrastText: $base;
+  --jf-palette-starIcon-main: $gold;
+}
+
+/* Default Cards */
+.defaultCardBackground1 {
+  background-color: $pine;
+  color: $base;
+}
+
+.defaultCardBackground2 {
+  background-color: $iris;
+  color: $base;
+}
+
+.defaultCardBackground3 {
+  background-color: $rose;
+  color: $base;
+}
+
+.defaultCardBackground4 {
+  background-color: $foam;
+  color: $base;
+}
+
+.defaultCardBackground5 {
+  background-color: $gold;
+  color: $base;
+}
+
+/* sliders */
+.mdl-slider-container .mdl-slider-background-lower {
+  background-color: $rose;
+}
+
+.mdl-slider {
+  color: $rose;
+}
+
+.mdl-slider::-webkit-slider-thumb {
+  background-color: $rose;
+}
+
+.mdl-slider::-moz-range-thumb {
+  background-color: $rose;
+}
+
+/* Loading Spinner */
+.mdl-spinner__layer-1 {
+  border-color: $rose;
+}
+
+.mdl-spinner__layer-2 {
+  border-color: $iris;
+}
+
+.mdl-spinner__layer-3 {
+  border-color: $foam;
+}
+
+.mdl-spinner__layer-4 {
+  border-color: $gold;
+}

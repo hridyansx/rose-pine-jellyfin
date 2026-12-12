@@ -1,0 +1,124 @@
+/* Rosé Pine Dawn for Jellyfin */
+/* by @hridyansx */
+
+:root {
+  --jf-palette-common-white: #464261;
+  --jf-palette-common-black: #faf4ed;
+  --jf-palette-background-default: #faf4ed;
+  --jf-palette-background-paper: #fffaf3;
+  --jf-palette-background-defaultChannel: 250 244 237;
+  --jf-palette-background-paperChannel: 255 250 243;
+
+  --jf-palette-AppBar-defaultBg: #fffaf3;
+  --jf-palette-AppBar-darkBg: #fffaf3;
+  --jf-palette-AppBar-darkColor: #464261;
+
+  --jf-palette-primary-main: #d7827e;
+  --jf-palette-primary-light: #d7827e;
+  --jf-palette-primary-dark: #d7827e;
+  --jf-palette-primary-contrastText: #faf4ed;
+  --jf-palette-primary-mainChannel: 215 130 126;
+
+  --jf-palette-secondary-main: #907aa9;
+  --jf-palette-secondary-light: #907aa9;
+  --jf-palette-secondary-dark: #907aa9;
+  --jf-palette-secondary-contrastText: #faf4ed;
+  --jf-palette-secondary-mainChannel: 144 122 169;
+
+  --jf-palette-text-primary: #464261;
+  --jf-palette-text-secondary: #797593;
+  --jf-palette-text-disabled: #9893a5;
+  --jf-palette-text-icon: #797593;
+  --jf-palette-text-primaryChannel: 87 82 121;
+  --jf-palette-text-secondaryChannel: 121 117 147;
+  --jf-palette-divider: #dfdad9;
+  --jf-palette-dividerChannel: 223 218 217;
+
+  --jf-palette-action-active: #d7827e;
+  --jf-palette-action-hover: #f2e9e1b3;
+  --jf-palette-action-selected: #f2e9e1;
+  --jf-palette-action-focus: #f2e9e1cc;
+  --jf-palette-action-disabled: #9893a580;
+  --jf-palette-action-disabledBackground: #f2e9e166;
+  --jf-palette-action-activeChannel: 215 130 126;
+  --jf-palette-action-selectedChannel: 242 233 225;
+
+  --jf-palette-FilledInput-bg: #f2e9e1;
+  --jf-palette-FilledInput-hoverBg: #dfdad9;
+  --jf-palette-FilledInput-disabledBg: #f2e9e180;
+  --jf-palette-SnackbarContent-bg: #f2e9e1;
+  --jf-palette-SnackbarContent-color: #464261;
+  --jf-palette-Tooltip-bg: #f2e9e1;
+
+  --jf-palette-error-main: #b4637a;
+  --jf-palette-error-light: #b4637a;
+  --jf-palette-error-dark: #b4637a;
+  --jf-palette-error-contrastText: #faf4ed;
+  --jf-palette-warning-main: #ea9d34;
+  --jf-palette-warning-contrastText: #faf4ed;
+  --jf-palette-info-main: #56949f;
+  --jf-palette-info-contrastText: #faf4ed;
+  --jf-palette-success-main: #286983;
+  --jf-palette-success-contrastText: #faf4ed;
+  --jf-palette-starIcon-main: #ea9d34;
+}
+
+/* Default Cards */
+.defaultCardBackground1 {
+  background-color: #286983;
+  color: #faf4ed;
+}
+
+.defaultCardBackground2 {
+  background-color: #907aa9;
+  color: #faf4ed;
+}
+
+.defaultCardBackground3 {
+  background-color: #d7827e;
+  color: #faf4ed;
+}
+
+.defaultCardBackground4 {
+  background-color: #56949f;
+  color: #faf4ed;
+}
+
+.defaultCardBackground5 {
+  background-color: #ea9d34;
+  color: #faf4ed;
+}
+
+/* sliders */
+.mdl-slider-container .mdl-slider-background-lower {
+  background-color: #d7827e;
+}
+
+.mdl-slider {
+  color: #d7827e;
+}
+
+.mdl-slider::-webkit-slider-thumb {
+  background-color: #d7827e;
+}
+
+.mdl-slider::-moz-range-thumb {
+  background-color: #d7827e;
+}
+
+/* Loading Spinner */
+.mdl-spinner__layer-1 {
+  border-color: #d7827e;
+}
+
+.mdl-spinner__layer-2 {
+  border-color: #907aa9;
+}
+
+.mdl-spinner__layer-3 {
+  border-color: #56949f;
+}
+
+.mdl-spinner__layer-4 {
+  border-color: #ea9d34;
+}

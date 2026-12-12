@@ -1,0 +1,482 @@
+/* $name for Jellyfin */
+
+* {
+  scrollbar-color: $overlay $surface;
+}
+
+::-webkit-scrollbar-track-piece {
+  background-color: $surface;
+}
+
+::-webkit-scrollbar-thumb:horizontal,
+::-webkit-scrollbar-thumb:vertical {
+  background-color: $overlay;
+  border-radius: 2px;
+}
+
+.defaultCardBackground1,
+.defaultCardBackground2,
+.defaultCardBackground3,
+.defaultCardBackground4,
+.defaultCardBackground5 {
+  background-color: $overlay !important;
+}
+
+.inputLabelFocused,
+.selectLabelFocused,
+.textareaLabelFocused,
+.button-flat:hover,
+.itemAction:focus,
+.emby-tab-button-active > .emby-button-foreground,
+.emby-button-foreground:focus,
+.mdl-slider,
+.upNextDialog-countdownText {
+  color: $rose;
+}
+
+.button-link,
+.lnkMediaFolder {
+  color: $iris !important;
+}
+
+.button-link:hover,
+.lnkMediaFolder:hover {
+  color: $rose !important;
+}
+
+.actionSheet,
+.actionSheetMenuItem {
+  color: $text;
+  background-color: $surface;
+}
+
+header.MuiAppBar-root:not(.osdHeader) {
+  background-color: $surface !important;
+  background-image: none !important;
+  color: $text !important;
+}
+
+header.MuiAppBar-root:not(.osdHeader) .MuiToolbar-root,
+header.MuiAppBar-root:not(.osdHeader) .MuiButtonBase-root,
+header.MuiAppBar-root:not(.osdHeader) .MuiSvgIcon-root,
+header.MuiAppBar-root:not(.osdHeader) .material-icons {
+  color: $text !important;
+}
+
+header.MuiAppBar-root:not(.osdHeader) .MuiButtonBase-root:hover,
+header.MuiAppBar-root:not(.osdHeader) .MuiButtonBase-root:focus-visible {
+  color: $rose !important;
+}
+
+.MuiDrawer-paper,
+.MuiPopover-paper,
+.MuiMenu-paper,
+.MuiMenu-list {
+  background-color: $surface;
+  color: $text;
+}
+
+.MuiDrawer-paper .MuiListItemText-primary,
+.MuiDrawer-paper .MuiListItemIcon-root,
+.MuiDrawer-paper .MuiTypography-root,
+.MuiMenuItem-root,
+.MuiMenuItem-root .MuiListItemIcon-root,
+.MuiMenuItem-root .MuiSvgIcon-root,
+.MuiMenuItem-root .material-icons,
+.dashboardSections .listItemBodyText,
+.dashboardSections .listItemIcon {
+  color: $text;
+}
+
+.MuiMenuItem-root:hover,
+.MuiMenuItem-root:focus-visible,
+.MuiMenuItem-root:hover .MuiListItemIcon-root,
+.MuiMenuItem-root:hover .MuiSvgIcon-root,
+.MuiMenuItem-root:hover .material-icons {
+  background-color: $overlay/70;
+  color: $rose;
+}
+
+.MuiDrawer-paper .MuiListItemButton-root.Mui-selected,
+.MuiDrawer-paper .MuiListItemButton-root.Mui-selected .MuiListItemText-primary,
+.MuiDrawer-paper .MuiListItemButton-root.Mui-selected .MuiListItemIcon-root,
+.MuiMenuItem-root.Mui-selected,
+.MuiMenuItem-root:active {
+  color: $foam;
+  background-color: $overlay;
+}
+
+.MuiTypography-root:not(.MuiTypography-caption):not(.MuiListItemText-secondary):not(.osdHeader *):not(.videoOsdBottom *):not(.bookOsd *),
+.MuiFormControlLabel-label,
+.MuiListItemText-primary,
+.MuiInputBase-input,
+.MuiSelect-select,
+.sectionTitle,
+.label,
+.inputLabel,
+.selectLabel,
+.checkboxLabel,
+.emby-button-foreground:not(.osdHeader *):not(.videoOsdBottom *) {
+  color: $text !important;
+}
+
+.MuiFormHelperText-root,
+.MuiListItemText-secondary,
+.MuiTypography-caption,
+.listItemBodyText,
+.fieldDescription,
+.secondary,
+.cardText-secondary {
+  color: $subtle !important;
+}
+
+.MuiCheckbox-root.MuiCheckbox-colorPrimary {
+  color: $subtle;
+}
+
+.MuiCheckbox-root.MuiCheckbox-colorPrimary.Mui-checked {
+  color: $rose;
+}
+
+.MuiContainer-root .MuiPaper-root,
+.MuiBox-root .MuiPaper-root:not(header) {
+  background-color: $surface !important;
+  background-image: none !important;
+  color: $text !important;
+}
+
+.MuiFilledInput-root,
+.MuiOutlinedInput-root {
+  background-color: $overlay !important;
+  color: $text !important;
+}
+
+.MuiFilledInput-root:hover,
+.MuiOutlinedInput-root:hover {
+  background-color: $highlightLow !important;
+}
+
+.MuiFilledInput-root::after,
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: $rose !important;
+}
+
+.MuiSelect-icon,
+.MuiInputLabel-root {
+  color: $subtle !important;
+}
+
+.MuiInputLabel-root.Mui-focused {
+  color: $rose !important;
+}
+
+.buttonActive,
+.button-accent-flat,
+.metadataSidebarIcon,
+.guide-date-tab-button.emby-tab-button-active,
+.guide-date-tab-button:focus,
+.layout-tv .paper-icon-button-light.show-focus:focus,
+.mdl-radio.show-focus .mdl-radio__button:focus + .mdl-radio__circles .mdl-radio__inner-circle,
+.mdl-radio.show-focus .mdl-radio__button:focus + .mdl-radio__circles .mdl-radio__outer-circle {
+  color: $rose !important;
+}
+
+.mdl-radio__focus-circle {
+  background: $rose;
+}
+
+.layout-tv .emby-button:not(.emby-tab-button).show-focus:focus {
+  background: $rose !important;
+}
+
+.iconOsdProgressInner,
+.mdl-slider-background-lower,
+.sliderMarker.watched,
+.mdl-slider::-moz-range-thumb,
+.mdl-slider::-webkit-slider-thumb {
+  background-color: $rose;
+}
+
+.itemProgressBar.playbackProgress .itemProgressBarForeground {
+  background-color: $rose !important;
+}
+
+.itemProgressBarForeground-recording {
+  background-color: $love !important;
+}
+
+.emby-checkbox:focus:not(:checked) + span + .checkboxOutline,
+.mdl-spinner__layer,
+.progressring-spiner,
+.itemSelectionPanel,
+.card:focus .cardBox.visualCardBox,
+.card:focus .cardBox:not(.visualCardBox) .cardScalable,
+.emby-input:focus,
+.emby-textarea:focus,
+.emby-select-withcolor:focus {
+  border-color: $rose !important;
+}
+
+.emby-checkbox:checked + span + .checkboxOutline {
+  color: $text;
+  background-color: $rose;
+  border-color: $rose;
+}
+
+.button-cancel,
+.button-cancel:focus {
+  color: $rose;
+  background: $base;
+}
+
+.paper-icon-button-light:hover:not(:disabled),
+.paper-icon-button-light:active:not(:disabled),
+.osdHeader .MuiIconButton-root:hover,
+.osdHeader .MuiIconButton-root:focus-visible,
+.osdHeader .headerButton:hover,
+.osdHeader .headerButton:focus-visible,
+.listItem:hover,
+.listItem:focus,
+.navMenuOption:hover,
+.navMenuOption:focus {
+  color: $rose !important;
+  background-color: $overlay/70 !important;
+}
+
+.selectionCommandsPanel > button > .material-icons,
+.checkboxOutline .checkboxIcon-checked {
+  color: $base;
+}
+
+.selectionCommandsPanel .itemSelectionCount,
+.layout-tv .emby-button:not(.emby-tab-button).show-focus:focus .listItem,
+.layout-tv .emby-button:not(.emby-tab-button).show-focus:focus .listItemBodyText {
+  color: $base !important;
+}
+
+.button-submit,
+.button-submit:focus,
+.button-alt,
+.button-alt:focus,
+.submit,
+.submit:focus,
+#btnAddPerson,
+#btnAddPerson:focus,
+.btnAddTrigger,
+.btnAddTrigger:focus,
+.btnAddUser,
+.btnAddUser:focus,
+::selection,
+::-moz-selection {
+  color: $base;
+  background: $rose;
+}
+
+.indicator,
+.navMenuOption-selected,
+.selectionCommandsPanel,
+.btnRefresh,
+.programCell:focus,
+div[data-role="controlgroup"] a.ui-btn-active {
+  color: $base !important;
+  background-color: $rose !important;
+}
+
+#btnShutdown,
+#deviceDeleteAll,
+.btnDeleteImage,
+.btnResetPassword {
+  color: $base !important;
+  background: $love !important;
+}
+
+.countIndicator,
+.fullSyncIndicator,
+.mediaSourceIndicator,
+.playedIndicator {
+  color: $base;
+  background-color: $pine;
+}
+
+.countIndicator > svg,
+.fullSyncIndicator > svg,
+.mediaSourceIndicator > svg,
+.playedIndicator > svg {
+  fill: $base;
+}
+
+.backdropContainer,
+.mainDrawer,
+.cardBox,
+.paperList,
+.emby-select-withcolor > option,
+.backgroundContainer,
+.nowPlayingPlaylist,
+.collapseContent {
+  background-color: $base;
+}
+
+.formDialogHeader,
+.dialog,
+.dashboardGeneralForm,
+html {
+  color: $text;
+  background-color: $base;
+}
+
+.detailRibbon,
+.backgroundContainer.withBackdrop {
+  background-color: $base/80;
+}
+
+.playlistSectionButton,
+.noBackdropTransparency .detailPagePrimaryContainer {
+  background: $surface;
+}
+
+.emby-input,
+.emby-textarea,
+.emby-select {
+  background: $surface;
+  border-color: $highlightMed;
+}
+
+.iconOsd,
+.logoScreenSaver,
+.programCell-active,
+.cardContent.defaultCardBackground,
+.cardContent .defaultCardBackground,
+.detailPageSecondaryContainer {
+  background-color: $surface !important;
+}
+
+.sliderBubble,
+.listItemIcon:not(.listItemIcon-transparent),
+.infoBanner,
+.nowPlayingBar {
+  color: $text;
+  background-color: $surface !important;
+}
+
+div[data-role="controlgroup"] .emby-button,
+.fab,
+.toast,
+.raised {
+  color: $text !important;
+  background-color: $surface !important;
+}
+
+.alphaPickerButton {
+  color: $muted;
+}
+
+.alphaPickerButton-selected {
+  color: $rose;
+}
+
+.mediaInfoText {
+  background: $overlay;
+}
+
+.iconOsdProgressOuter,
+.mdl-slider-background-flex,
+.formDialogHeader:not(.formDialogHeader-clear),
+.formDialogFooter:not(.formDialogFooter-clear),
+.cardBox:not(.visualCardBox) .cardPadder {
+  background-color: $overlay;
+}
+
+.itemProgressBar.backgroundProgress .itemProgressBarForeground {
+  background-color: $overlay !important;
+}
+
+.listItem-border,
+.emby-collapsible-button {
+  border-color: $highlightMed !important;
+}
+
+.actionsheetDivider {
+  background-color: $highlightMed !important;
+}
+
+.cardText,
+.detailSectionContent,
+.trackSelections,
+.emby-input,
+.itemDetailsGroup,
+.checkboxOutline,
+.emby-textarea,
+.emby-select,
+.sidebarHeader,
+.listItem,
+.dashboardGeneralForm,
+.dashboardSections,
+.navMenuOption,
+.inputLabel,
+.content-primary,
+.itemName,
+.searchfields-icon,
+.iconOsd .iconOsdIcon,
+.upNextContainer,
+.selectionCommandsPanel > button:hover > .material-icons,
+.paperListLabel,
+.emby-tab-button-active,
+legend {
+  color: $text;
+}
+
+.pageTitle:not(.osdHeader *),
+.paper-icon-button-light:not(.osdHeader *):not(.videoOsdBottom *):not(.cardOverlayButton):not(.bookOsd *) {
+  color: $text;
+}
+
+.mediaInfoOfficialRating,
+.guideProgramNameCaretIcon,
+.mediaInfoItem,
+.listItemButton,
+.checkboxListLabel {
+  color: $text !important;
+}
+
+.alphaPickerRow,
+.devices-subheader,
+.nowPlayingBarSecondaryText,
+.inputLabelUnfocused,
+.textareaLabelUnfocused,
+.emby-tab-button {
+  color: $subtle;
+}
+
+.emby-tab-button:not(.emby-tab-button-active) > .emby-button-foreground,
+.fieldDescription,
+.secondary {
+  color: $subtle !important;
+}
+
+.mdl-slider-background-upper {
+  background-color: $highlightHigh;
+}
+
+.transparentDocument .pageTitle,
+.sessionAppName,
+.sessionNowPlayingInfo,
+.sessionNowPlayingTime {
+  color: $text;
+}
+
+.playstatebutton-icon-played,
+.ratingbutton-icon-withrating {
+  color: $love;
+}
+
+.notification_important {
+  color: $love !important;
+}
+
+.notifications {
+  color: $foam !important;
+}
+
+.starIcon {
+  color: $gold;
+}

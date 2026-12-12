@@ -13,15 +13,21 @@
 
     - Rosé Pine
 
-        ``` @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine.css'); ```
+        ```css
+       @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine.css');
+        ```
 
     - Rosé Pine Moon
 
-        ``` @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine-moon.css'); ```
+        ```css
+       @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine-moon.css');
+        ```
 
     - Rosé Pine Dawn
 
-        ``` @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine-dawn.css'); ```
+        ```css
+       @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine-dawn.css');
+        ```
 
 2. Open settings, navigate to Display and paste the CSS into the section called "Custom CSS code"
 

@@ -246,11 +246,24 @@
   border-color: #dfdad9;
 }
 
-.programCell-sports { background: #907aa9 !important; color: #464261; }
-.programCell-movie { background: #d7827e !important; color: #464261; }
-.programCell-kids { background: #56949f !important; color: #464261; }
-.programCell-news { background: #286983 !important; color: #faf4ed; }
-.programCell-active { background: #f2e9e1 !important; color: #464261; }
+.itemLinearProgress.MuiLinearProgress-root {
+  background-color: #dfdad9 !important;
+}
+
+.itemLinearProgress .MuiLinearProgress-barColorPrimary {
+  background-color: #d7827e !important;
+}
+
+.programCell-sports:not(:focus):not(:active) { background: #907aa9 !important; color: #464261; }
+.programCell-movie:not(:focus):not(:active)  { background: #d7827e !important; color: #464261; }
+.programCell-kids:not(:focus):not(:active)   { background: #56949f !important; color: #464261; }
+.programCell-news:not(:focus):not(:active)   { background: #286983 !important; color: #faf4ed; }
+
+button.programCell.programCell-active:not(:focus):not(:active),
+.programCell.programCell-active:not(:focus):not(:active) {
+  background: #f2e9e1 !important;
+  color: #464261;
+}
 
 .guide-programTextIcon {
   background: #f2e9e1;
@@ -266,27 +279,27 @@
 
 /* Default Cards */
 .defaultCardBackground1 {
-  background-color: #286983;
+  background-color: #286983 !important;
   color: #faf4ed;
 }
 
 .defaultCardBackground2 {
-  background-color: #907aa9;
+  background-color: #907aa9 !important;
   color: #464261;
 }
 
 .defaultCardBackground3 {
-  background-color: #d7827e;
+  background-color: #56949f !important;
   color: #464261;
 }
 
 .defaultCardBackground4 {
-  background-color: #56949f;
+  background-color: #ea9d34 !important;
   color: #464261;
 }
 
 .defaultCardBackground5 {
-  background-color: #ea9d34;
+  background-color: #b4637a !important;
   color: #464261;
 }
 
@@ -347,14 +360,14 @@
 :root,
 * {
   scrollbar-width: thin;
-  scrollbar-color: #cecacd #faf4ed;
+  scrollbar-color: #cecacd #faf4ed !important;
 }
 
 ::-webkit-scrollbar-track-piece {
-  background-color: #fffaf3;
+  background-color: #fffaf3 !important;
 }
 
 ::-webkit-scrollbar-thumb:horizontal,
 ::-webkit-scrollbar-thumb:vertical {
-  background: #cecacd;
+  background: #cecacd !important;
 }

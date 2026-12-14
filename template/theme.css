@@ -246,11 +246,24 @@
   border-color: $highlightMed;
 }
 
-.programCell-sports { background: $iris !important; color: $($base|$base|$text); }
-.programCell-movie { background: $rose !important; color: $($base|$base|$text); }
-.programCell-kids { background: $foam !important; color: $($base|$base|$text); }
-.programCell-news { background: $pine !important; color: $($text|$text|$base); }
-.programCell-active { background: $overlay !important; color: $text; }
+.itemLinearProgress.MuiLinearProgress-root {
+  background-color: $highlightMed !important;
+}
+
+.itemLinearProgress .MuiLinearProgress-barColorPrimary {
+  background-color: $rose !important;
+}
+
+.programCell-sports:not(:focus):not(:active) { background: $iris !important; color: $($base|$base|$text); }
+.programCell-movie:not(:focus):not(:active)  { background: $rose !important; color: $($base|$base|$text); }
+.programCell-kids:not(:focus):not(:active)   { background: $foam !important; color: $($base|$base|$text); }
+.programCell-news:not(:focus):not(:active)   { background: $pine !important; color: $($text|$text|$base); }
+
+button.programCell.programCell-active:not(:focus):not(:active),
+.programCell.programCell-active:not(:focus):not(:active) {
+  background: $overlay !important;
+  color: $text;
+}
 
 .guide-programTextIcon {
   background: $overlay;
@@ -266,27 +279,27 @@
 
 /* Default Cards */
 .defaultCardBackground1 {
-  background-color: $pine;
+  background-color: $pine !important;
   color: $($text|$text|$base);
 }
 
 .defaultCardBackground2 {
-  background-color: $iris;
+  background-color: $iris !important;
   color: $($base|$base|$text);
 }
 
 .defaultCardBackground3 {
-  background-color: $rose;
+  background-color: $foam !important;
   color: $($base|$base|$text);
 }
 
 .defaultCardBackground4 {
-  background-color: $foam;
+  background-color: $gold !important;
   color: $($base|$base|$text);
 }
 
 .defaultCardBackground5 {
-  background-color: $gold;
+  background-color: $love !important;
   color: $($base|$base|$text);
 }
 
@@ -347,14 +360,14 @@
 :root,
 * {
   scrollbar-width: thin;
-  scrollbar-color: $highlightHigh $base;
+  scrollbar-color: $highlightHigh $base !important;
 }
 
 ::-webkit-scrollbar-track-piece {
-  background-color: $surface;
+  background-color: $surface !important;
 }
 
 ::-webkit-scrollbar-thumb:horizontal,
 ::-webkit-scrollbar-thumb:vertical {
-  background: $highlightHigh;
+  background: $highlightHigh !important;
 }

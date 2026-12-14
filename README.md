@@ -7,7 +7,7 @@
 
 ## Usage
 
-> Requires **Jellyfin 10.9+** 
+> Requires **Jellyfin 12.0+** 
 
 1. Copy your preferred import rule:
 

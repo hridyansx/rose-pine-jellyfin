@@ -1,9 +1,16 @@
 /* $name for Jellyfin */
 /* by @hridyansx */
 
-:root {
+:root,
+:root[data-theme] {
+  color-scheme: $(dark|dark|light);
+
   --jf-palette-common-white: $text;
   --jf-palette-common-black: $base;
+  --jf-palette-common-background: $base;
+  --jf-palette-common-backgroundChannel: $(25 23 36|35 33 54|250 244 237);
+  --jf-palette-common-onBackground: $text;
+  --jf-palette-common-onBackgroundChannel: $(224 222 244|224 222 244|87 82 121);
   --jf-palette-background-default: $base;
   --jf-palette-background-paper: $surface;
   --jf-palette-background-defaultChannel: $(25 23 36|35 33 54|250 244 237);
@@ -16,14 +23,20 @@
   --jf-palette-primary-main: $rose;
   --jf-palette-primary-light: $rose;
   --jf-palette-primary-dark: $rose;
-  --jf-palette-primary-contrastText: $base;
+  --jf-palette-primary-contrastText: $($base|$base|$text);
   --jf-palette-primary-mainChannel: $(235 188 186|234 154 151|215 130 126);
+  --jf-palette-primary-lightChannel: $(235 188 186|234 154 151|215 130 126);
+  --jf-palette-primary-darkChannel: $(235 188 186|234 154 151|215 130 126);
+  --jf-palette-primary-contrastTextChannel: $(25 23 36|35 33 54|87 82 121);
 
   --jf-palette-secondary-main: $iris;
   --jf-palette-secondary-light: $iris;
   --jf-palette-secondary-dark: $iris;
-  --jf-palette-secondary-contrastText: $base;
+  --jf-palette-secondary-contrastText: $($base|$base|$text);
   --jf-palette-secondary-mainChannel: $(196 167 231|196 167 231|144 122 169);
+  --jf-palette-secondary-lightChannel: $(196 167 231|196 167 231|144 122 169);
+  --jf-palette-secondary-darkChannel: $(196 167 231|196 167 231|144 122 169);
+  --jf-palette-secondary-contrastTextChannel: $(25 23 36|35 33 54|87 82 121);
 
   --jf-palette-text-primary: $text;
   --jf-palette-text-secondary: $subtle;
@@ -35,9 +48,9 @@
   --jf-palette-dividerChannel: $(64 61 82|68 65 90|223 218 217);
 
   --jf-palette-action-active: $rose;
-  --jf-palette-action-hover: $overlay/70;
+  --jf-palette-action-hover: $overlay/25;
   --jf-palette-action-selected: $overlay;
-  --jf-palette-action-focus: $overlay/80;
+  --jf-palette-action-focus: $overlay/35;
   --jf-palette-action-disabled: $muted/50;
   --jf-palette-action-disabledBackground: $overlay/40;
   --jf-palette-action-activeChannel: $(235 188 186|234 154 151|215 130 126);
@@ -46,47 +59,254 @@
   --jf-palette-FilledInput-bg: $overlay;
   --jf-palette-FilledInput-hoverBg: $highlightMed;
   --jf-palette-FilledInput-disabledBg: $overlay/50;
+  --jf-palette-FilledInput-borderColor: $overlay;
+  --jf-palette-Button-inheritContainedBg: $overlay;
+  --jf-palette-Button-inheritContainedHoverBg: $highlightMed;
+  --jf-palette-Avatar-defaultBg: $highlightMed;
+  --jf-palette-Chip-defaultBorder: $highlightMed;
+  --jf-palette-Chip-defaultIconColor: $subtle;
+  --jf-palette-Chip-defaultAvatarColor: $overlay;
+  --jf-palette-TableCell-border: $highlightMed;
+  --jf-palette-StepConnector-border: $highlightMed;
+  --jf-palette-StepContent-border: $highlightMed;
+  --jf-palette-Switch-defaultColor: $subtle;
+  --jf-palette-Switch-defaultDisabledColor: $muted/50;
+  --jf-palette-Switch-primaryDisabledColor: $rose/40;
+  --jf-palette-Switch-secondaryDisabledColor: $iris/40;
+  --jf-palette-Switch-errorDisabledColor: $love/40;
+  --jf-palette-Switch-warningDisabledColor: $gold/40;
+  --jf-palette-Switch-infoDisabledColor: $foam/40;
+  --jf-palette-Switch-successDisabledColor: $pine/40;
+  --jf-palette-LinearProgress-primaryBg: $rose;
+  --jf-palette-LinearProgress-secondaryBg: $iris;
+  --jf-palette-LinearProgress-errorBg: $love;
+  --jf-palette-LinearProgress-warningBg: $gold;
+  --jf-palette-LinearProgress-infoBg: $foam;
+  --jf-palette-LinearProgress-successBg: $pine;
+  --jf-palette-Slider-primaryTrack: $rose;
+  --jf-palette-Slider-secondaryTrack: $iris;
+  --jf-palette-Slider-errorTrack: $love;
+  --jf-palette-Slider-warningTrack: $gold;
+  --jf-palette-Slider-infoTrack: $foam;
+  --jf-palette-Slider-successTrack: $pine;
+  --jf-palette-Skeleton-bg: $overlay;
   --jf-palette-SnackbarContent-bg: $overlay;
   --jf-palette-SnackbarContent-color: $text;
   --jf-palette-Tooltip-bg: $overlay;
+  --jf-palette-SpeedDialAction-fabHoverBg: $highlightMed;
 
   --jf-palette-error-main: $love;
   --jf-palette-error-light: $love;
   --jf-palette-error-dark: $love;
-  --jf-palette-error-contrastText: $base;
+  --jf-palette-error-contrastText: $($base|$base|$text);
+  --jf-palette-error-mainChannel: $(235 111 146|235 111 146|180 99 122);
+  --jf-palette-error-lightChannel: $(235 111 146|235 111 146|180 99 122);
+  --jf-palette-error-darkChannel: $(235 111 146|235 111 146|180 99 122);
+  --jf-palette-error-contrastTextChannel: $(25 23 36|35 33 54|87 82 121);
+
   --jf-palette-warning-main: $gold;
-  --jf-palette-warning-contrastText: $base;
+  --jf-palette-warning-light: $gold;
+  --jf-palette-warning-dark: $gold;
+  --jf-palette-warning-contrastText: $($base|$base|$text);
+  --jf-palette-warning-mainChannel: $(246 193 119|246 193 119|234 157 52);
+  --jf-palette-warning-lightChannel: $(246 193 119|246 193 119|234 157 52);
+  --jf-palette-warning-darkChannel: $(246 193 119|246 193 119|234 157 52);
+  --jf-palette-warning-contrastTextChannel: $(25 23 36|35 33 54|87 82 121);
+
   --jf-palette-info-main: $foam;
-  --jf-palette-info-contrastText: $base;
+  --jf-palette-info-light: $foam;
+  --jf-palette-info-dark: $foam;
+  --jf-palette-info-contrastText: $($base|$base|$text);
+  --jf-palette-info-mainChannel: $(156 207 216|156 207 216|86 148 159);
+  --jf-palette-info-lightChannel: $(156 207 216|156 207 216|86 148 159);
+  --jf-palette-info-darkChannel: $(156 207 216|156 207 216|86 148 159);
+  --jf-palette-info-contrastTextChannel: $(25 23 36|35 33 54|87 82 121);
+
   --jf-palette-success-main: $pine;
-  --jf-palette-success-contrastText: $base;
+  --jf-palette-success-light: $pine;
+  --jf-palette-success-dark: $pine;
+  --jf-palette-success-contrastText: $($text|$text|$base);
+  --jf-palette-success-mainChannel: $(49 116 143|62 143 176|40 105 131);
+  --jf-palette-success-lightChannel: $(49 116 143|62 143 176|40 105 131);
+  --jf-palette-success-darkChannel: $(49 116 143|62 143 176|40 105 131);
+  --jf-palette-success-contrastTextChannel: $(224 222 244|224 222 244|250 244 237);
+
   --jf-palette-starIcon-main: $gold;
+  --jf-palette-starIcon-mainChannel: $(246 193 119|246 193 119|234 157 52);
+
+  --jf-palette-Alert-errorColor: $love;
+  --jf-palette-Alert-errorFilledBg: $love;
+  --jf-palette-Alert-errorFilledColor: $($base|$base|$text);
+  --jf-palette-Alert-errorIconColor: $love;
+  --jf-palette-Alert-errorStandardBg: $surface;
+  --jf-palette-Alert-infoColor: $foam;
+  --jf-palette-Alert-infoFilledBg: $foam;
+  --jf-palette-Alert-infoFilledColor: $($base|$base|$text);
+  --jf-palette-Alert-infoIconColor: $foam;
+  --jf-palette-Alert-infoStandardBg: $surface;
+  --jf-palette-Alert-successColor: $pine;
+  --jf-palette-Alert-successFilledBg: $pine;
+  --jf-palette-Alert-successFilledColor: $($text|$text|$base);
+  --jf-palette-Alert-successIconColor: $pine;
+  --jf-palette-Alert-successStandardBg: $surface;
+  --jf-palette-Alert-warningColor: $gold;
+  --jf-palette-Alert-warningFilledBg: $gold;
+  --jf-palette-Alert-warningFilledColor: $($base|$base|$text);
+  --jf-palette-Alert-warningIconColor: $gold;
+  --jf-palette-Alert-warningStandardBg: $surface;
+
+  --jf-palette-grey-50: $text;
+  --jf-palette-grey-100: $subtle;
+  --jf-palette-grey-200: $muted;
+  --jf-palette-grey-300: $highlightHigh;
+  --jf-palette-grey-400: $highlightMed;
+  --jf-palette-grey-500: $highlightLow;
+  --jf-palette-grey-600: $overlay;
+  --jf-palette-grey-700: $surface;
+  --jf-palette-grey-800: $base;
+  --jf-palette-grey-900: $base;
+  --jf-palette-grey-A100: $surface;
+  --jf-palette-grey-A200: $overlay;
+  --jf-palette-grey-A400: $highlightMed;
+  --jf-palette-grey-A700: $highlightHigh;
+
+/*  These can be used for Theming but avoiding here
+  --jf-card-borderRadius: ;
+  --jf-shape-borderRadius: ;
+  --jf-spacing: ;
+  --jf-opacity-inputPlaceholder: ;
+  --jf-opacity-inputUnderline: ;
+  --jf-opacity-switchTrack: ;
+  --jf-opacity-switchTrackDisabled: ;
+  --jf-font-body1: ;
+  --jf-font-body2: ;
+  --jf-font-button: ;
+  --jf-font-caption: ;
+  --jf-font-h1: ;
+  --jf-font-h2: ;
+  --jf-font-h3: ;
+  --jf-font-h4: ;
+  --jf-font-h5: ;
+  --jf-font-h6: ;
+  --jf-font-inherit: ;
+  --jf-font-overline: ;
+  --jf-font-subtitle1: ;
+  --jf-font-subtitle2: ;
+  --jf-overlays-0: ;
+  --jf-overlays-1: ;
+  --jf-overlays-2: ;
+  ...
+  --jf-overlays-24: ;
+  --jf-shadows-0: ;
+  --jf-shadows-1: ;
+  --jf-shadows-2: ;
+  ...
+  --jf-shadows-24: ;
+  --jf-zIndex-appBar: ;
+  --jf-zIndex-drawer: ;
+  --jf-zIndex-fab: ;
+  --jf-zIndex-mobileStepper: ;
+  --jf-zIndex-modal: ;
+  --jf-zIndex-snackbar: ;
+  --jf-zIndex-speedDial: ;
+  --jf-zIndex-tooltip: ;
+  --jf-palette-action-activatedOpacity: ;
+  --jf-palette-action-disabledOpacity: ;
+  --jf-palette-action-focusOpacity: ;
+  --jf-palette-action-hoverOpacity: ;
+  --jf-palette-action-selectedOpacity: ;
+  --jf-palette-background-defaultImage: ; 
+  --jf-palette-AppBar-transparentBg: ;
+  --jf-palette-AppBar-gradient: ; */
+}
+
+/* Legacy elements */
+.collapseContent,
+.formDialogFooter:not(.formDialogFooter-clear),
+.formDialogHeader:not(.formDialogHeader-clear),
+.paperList,
+.visualCardBox,
+.cardBox:not(.visualCardBox) .cardPadder,
+.actionSheet,
+.nowPlayingBar {
+  background-color: $surface;
+}
+
+.layout-tv .formDialogFooter:not(.formDialogFooter-clear) {
+  background-color: transparent;
+}
+
+.cardPadder .cardImageIcon {
+  color: $muted;
+}
+
+.channelPrograms,
+.guide-channelHeaderCell,
+.programCell {
+  border-color: $highlightMed;
+}
+
+.programCell-sports { background: $iris !important; color: $($base|$base|$text); }
+.programCell-movie { background: $rose !important; color: $($base|$base|$text); }
+.programCell-kids { background: $foam !important; color: $($base|$base|$text); }
+.programCell-news { background: $pine !important; color: $($text|$text|$base); }
+.programCell-active { background: $overlay !important; color: $text; }
+
+.guide-programTextIcon {
+  background: $overlay;
+  color: $text;
+}
+
+.detailTable th,
+.detailTable td,
+.tblLibraryReport th,
+.tblLibraryReport td {
+  border-color: $highlightMed;
 }
 
 /* Default Cards */
 .defaultCardBackground1 {
   background-color: $pine;
-  color: $base;
+  color: $($text|$text|$base);
 }
 
 .defaultCardBackground2 {
   background-color: $iris;
-  color: $base;
+  color: $($base|$base|$text);
 }
 
 .defaultCardBackground3 {
   background-color: $rose;
-  color: $base;
+  color: $($base|$base|$text);
 }
 
 .defaultCardBackground4 {
   background-color: $foam;
-  color: $base;
+  color: $($base|$base|$text);
 }
 
 .defaultCardBackground5 {
   background-color: $gold;
-  color: $base;
+  color: $($base|$base|$text);
+}
+
+/* sliders */
+.MuiSlider-root {
+  color: $rose;
+}
+
+.MuiSlider-track {
+  background-color: $rose;
+  border-color: $rose;
+}
+
+.MuiSlider-rail {
+  background-color: $highlightMed;
+  opacity: 1;
+}
+
+.MuiSlider-thumb {
+  background-color: $rose;
 }
 
 /* sliders */
@@ -106,7 +326,7 @@
   background-color: $rose;
 }
 
-/* Loading Spinner */
+/* Loading spinner */
 .mdl-spinner__layer-1 {
   border-color: $rose;
 }
@@ -121,4 +341,20 @@
 
 .mdl-spinner__layer-4 {
   border-color: $gold;
+}
+
+/* scrollbar */
+:root,
+* {
+  scrollbar-width: thin;
+  scrollbar-color: $highlightHigh $base;
+}
+
+::-webkit-scrollbar-track-piece {
+  background-color: $surface;
+}
+
+::-webkit-scrollbar-thumb:horizontal,
+::-webkit-scrollbar-thumb:vertical {
+  background: $highlightHigh;
 }

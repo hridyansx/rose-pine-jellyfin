@@ -1,9 +1,16 @@
 /* Rosé Pine Dawn for Jellyfin */
 /* by @hridyansx */
 
-:root {
+:root,
+:root[data-theme] {
+  color-scheme: light;
+
   --jf-palette-common-white: #464261;
   --jf-palette-common-black: #faf4ed;
+  --jf-palette-common-background: #faf4ed;
+  --jf-palette-common-backgroundChannel: 250 244 237;
+  --jf-palette-common-onBackground: #464261;
+  --jf-palette-common-onBackgroundChannel: 87 82 121;
   --jf-palette-background-default: #faf4ed;
   --jf-palette-background-paper: #fffaf3;
   --jf-palette-background-defaultChannel: 250 244 237;
@@ -16,14 +23,20 @@
   --jf-palette-primary-main: #d7827e;
   --jf-palette-primary-light: #d7827e;
   --jf-palette-primary-dark: #d7827e;
-  --jf-palette-primary-contrastText: #faf4ed;
+  --jf-palette-primary-contrastText: #464261;
   --jf-palette-primary-mainChannel: 215 130 126;
+  --jf-palette-primary-lightChannel: 215 130 126;
+  --jf-palette-primary-darkChannel: 215 130 126;
+  --jf-palette-primary-contrastTextChannel: 87 82 121;
 
   --jf-palette-secondary-main: #907aa9;
   --jf-palette-secondary-light: #907aa9;
   --jf-palette-secondary-dark: #907aa9;
-  --jf-palette-secondary-contrastText: #faf4ed;
+  --jf-palette-secondary-contrastText: #464261;
   --jf-palette-secondary-mainChannel: 144 122 169;
+  --jf-palette-secondary-lightChannel: 144 122 169;
+  --jf-palette-secondary-darkChannel: 144 122 169;
+  --jf-palette-secondary-contrastTextChannel: 87 82 121;
 
   --jf-palette-text-primary: #464261;
   --jf-palette-text-secondary: #797593;
@@ -35,9 +48,9 @@
   --jf-palette-dividerChannel: 223 218 217;
 
   --jf-palette-action-active: #d7827e;
-  --jf-palette-action-hover: #f2e9e1b3;
+  --jf-palette-action-hover: #f2e9e140;
   --jf-palette-action-selected: #f2e9e1;
-  --jf-palette-action-focus: #f2e9e1cc;
+  --jf-palette-action-focus: #f2e9e159;
   --jf-palette-action-disabled: #9893a580;
   --jf-palette-action-disabledBackground: #f2e9e166;
   --jf-palette-action-activeChannel: 215 130 126;
@@ -46,21 +59,209 @@
   --jf-palette-FilledInput-bg: #f2e9e1;
   --jf-palette-FilledInput-hoverBg: #dfdad9;
   --jf-palette-FilledInput-disabledBg: #f2e9e180;
+  --jf-palette-FilledInput-borderColor: #f2e9e1;
+  --jf-palette-Button-inheritContainedBg: #f2e9e1;
+  --jf-palette-Button-inheritContainedHoverBg: #dfdad9;
+  --jf-palette-Avatar-defaultBg: #dfdad9;
+  --jf-palette-Chip-defaultBorder: #dfdad9;
+  --jf-palette-Chip-defaultIconColor: #797593;
+  --jf-palette-Chip-defaultAvatarColor: #f2e9e1;
+  --jf-palette-TableCell-border: #dfdad9;
+  --jf-palette-StepConnector-border: #dfdad9;
+  --jf-palette-StepContent-border: #dfdad9;
+  --jf-palette-Switch-defaultColor: #797593;
+  --jf-palette-Switch-defaultDisabledColor: #9893a580;
+  --jf-palette-Switch-primaryDisabledColor: #d7827e66;
+  --jf-palette-Switch-secondaryDisabledColor: #907aa966;
+  --jf-palette-Switch-errorDisabledColor: #b4637a66;
+  --jf-palette-Switch-warningDisabledColor: #ea9d3466;
+  --jf-palette-Switch-infoDisabledColor: #56949f66;
+  --jf-palette-Switch-successDisabledColor: #28698366;
+  --jf-palette-LinearProgress-primaryBg: #d7827e;
+  --jf-palette-LinearProgress-secondaryBg: #907aa9;
+  --jf-palette-LinearProgress-errorBg: #b4637a;
+  --jf-palette-LinearProgress-warningBg: #ea9d34;
+  --jf-palette-LinearProgress-infoBg: #56949f;
+  --jf-palette-LinearProgress-successBg: #286983;
+  --jf-palette-Slider-primaryTrack: #d7827e;
+  --jf-palette-Slider-secondaryTrack: #907aa9;
+  --jf-palette-Slider-errorTrack: #b4637a;
+  --jf-palette-Slider-warningTrack: #ea9d34;
+  --jf-palette-Slider-infoTrack: #56949f;
+  --jf-palette-Slider-successTrack: #286983;
+  --jf-palette-Skeleton-bg: #f2e9e1;
   --jf-palette-SnackbarContent-bg: #f2e9e1;
   --jf-palette-SnackbarContent-color: #464261;
   --jf-palette-Tooltip-bg: #f2e9e1;
+  --jf-palette-SpeedDialAction-fabHoverBg: #dfdad9;
 
   --jf-palette-error-main: #b4637a;
   --jf-palette-error-light: #b4637a;
   --jf-palette-error-dark: #b4637a;
-  --jf-palette-error-contrastText: #faf4ed;
+  --jf-palette-error-contrastText: #464261;
+  --jf-palette-error-mainChannel: 180 99 122;
+  --jf-palette-error-lightChannel: 180 99 122;
+  --jf-palette-error-darkChannel: 180 99 122;
+  --jf-palette-error-contrastTextChannel: 87 82 121;
+
   --jf-palette-warning-main: #ea9d34;
-  --jf-palette-warning-contrastText: #faf4ed;
+  --jf-palette-warning-light: #ea9d34;
+  --jf-palette-warning-dark: #ea9d34;
+  --jf-palette-warning-contrastText: #464261;
+  --jf-palette-warning-mainChannel: 234 157 52;
+  --jf-palette-warning-lightChannel: 234 157 52;
+  --jf-palette-warning-darkChannel: 234 157 52;
+  --jf-palette-warning-contrastTextChannel: 87 82 121;
+
   --jf-palette-info-main: #56949f;
-  --jf-palette-info-contrastText: #faf4ed;
+  --jf-palette-info-light: #56949f;
+  --jf-palette-info-dark: #56949f;
+  --jf-palette-info-contrastText: #464261;
+  --jf-palette-info-mainChannel: 86 148 159;
+  --jf-palette-info-lightChannel: 86 148 159;
+  --jf-palette-info-darkChannel: 86 148 159;
+  --jf-palette-info-contrastTextChannel: 87 82 121;
+
   --jf-palette-success-main: #286983;
+  --jf-palette-success-light: #286983;
+  --jf-palette-success-dark: #286983;
   --jf-palette-success-contrastText: #faf4ed;
+  --jf-palette-success-mainChannel: 40 105 131;
+  --jf-palette-success-lightChannel: 40 105 131;
+  --jf-palette-success-darkChannel: 40 105 131;
+  --jf-palette-success-contrastTextChannel: 250 244 237;
+
   --jf-palette-starIcon-main: #ea9d34;
+  --jf-palette-starIcon-mainChannel: 234 157 52;
+
+  --jf-palette-Alert-errorColor: #b4637a;
+  --jf-palette-Alert-errorFilledBg: #b4637a;
+  --jf-palette-Alert-errorFilledColor: #464261;
+  --jf-palette-Alert-errorIconColor: #b4637a;
+  --jf-palette-Alert-errorStandardBg: #fffaf3;
+  --jf-palette-Alert-infoColor: #56949f;
+  --jf-palette-Alert-infoFilledBg: #56949f;
+  --jf-palette-Alert-infoFilledColor: #464261;
+  --jf-palette-Alert-infoIconColor: #56949f;
+  --jf-palette-Alert-infoStandardBg: #fffaf3;
+  --jf-palette-Alert-successColor: #286983;
+  --jf-palette-Alert-successFilledBg: #286983;
+  --jf-palette-Alert-successFilledColor: #faf4ed;
+  --jf-palette-Alert-successIconColor: #286983;
+  --jf-palette-Alert-successStandardBg: #fffaf3;
+  --jf-palette-Alert-warningColor: #ea9d34;
+  --jf-palette-Alert-warningFilledBg: #ea9d34;
+  --jf-palette-Alert-warningFilledColor: #464261;
+  --jf-palette-Alert-warningIconColor: #ea9d34;
+  --jf-palette-Alert-warningStandardBg: #fffaf3;
+
+  --jf-palette-grey-50: #464261;
+  --jf-palette-grey-100: #797593;
+  --jf-palette-grey-200: #9893a5;
+  --jf-palette-grey-300: #cecacd;
+  --jf-palette-grey-400: #dfdad9;
+  --jf-palette-grey-500: #f4ede8;
+  --jf-palette-grey-600: #f2e9e1;
+  --jf-palette-grey-700: #fffaf3;
+  --jf-palette-grey-800: #faf4ed;
+  --jf-palette-grey-900: #faf4ed;
+  --jf-palette-grey-A100: #fffaf3;
+  --jf-palette-grey-A200: #f2e9e1;
+  --jf-palette-grey-A400: #dfdad9;
+  --jf-palette-grey-A700: #cecacd;
+
+/*  These can be used for Theming but avoiding here
+  --jf-card-borderRadius: ;
+  --jf-shape-borderRadius: ;
+  --jf-spacing: ;
+  --jf-opacity-inputPlaceholder: ;
+  --jf-opacity-inputUnderline: ;
+  --jf-opacity-switchTrack: ;
+  --jf-opacity-switchTrackDisabled: ;
+  --jf-font-body1: ;
+  --jf-font-body2: ;
+  --jf-font-button: ;
+  --jf-font-caption: ;
+  --jf-font-h1: ;
+  --jf-font-h2: ;
+  --jf-font-h3: ;
+  --jf-font-h4: ;
+  --jf-font-h5: ;
+  --jf-font-h6: ;
+  --jf-font-inherit: ;
+  --jf-font-overline: ;
+  --jf-font-subtitle1: ;
+  --jf-font-subtitle2: ;
+  --jf-overlays-0: ;
+  --jf-overlays-1: ;
+  --jf-overlays-2: ;
+  ...
+  --jf-overlays-24: ;
+  --jf-shadows-0: ;
+  --jf-shadows-1: ;
+  --jf-shadows-2: ;
+  ...
+  --jf-shadows-24: ;
+  --jf-zIndex-appBar: ;
+  --jf-zIndex-drawer: ;
+  --jf-zIndex-fab: ;
+  --jf-zIndex-mobileStepper: ;
+  --jf-zIndex-modal: ;
+  --jf-zIndex-snackbar: ;
+  --jf-zIndex-speedDial: ;
+  --jf-zIndex-tooltip: ;
+  --jf-palette-action-activatedOpacity: ;
+  --jf-palette-action-disabledOpacity: ;
+  --jf-palette-action-focusOpacity: ;
+  --jf-palette-action-hoverOpacity: ;
+  --jf-palette-action-selectedOpacity: ;
+  --jf-palette-background-defaultImage: ; 
+  --jf-palette-AppBar-transparentBg: ;
+  --jf-palette-AppBar-gradient: ; */
+}
+
+/* Legacy elements */
+.collapseContent,
+.formDialogFooter:not(.formDialogFooter-clear),
+.formDialogHeader:not(.formDialogHeader-clear),
+.paperList,
+.visualCardBox,
+.cardBox:not(.visualCardBox) .cardPadder,
+.actionSheet,
+.nowPlayingBar {
+  background-color: #fffaf3;
+}
+
+.layout-tv .formDialogFooter:not(.formDialogFooter-clear) {
+  background-color: transparent;
+}
+
+.cardPadder .cardImageIcon {
+  color: #9893a5;
+}
+
+.channelPrograms,
+.guide-channelHeaderCell,
+.programCell {
+  border-color: #dfdad9;
+}
+
+.programCell-sports { background: #907aa9 !important; color: #464261; }
+.programCell-movie { background: #d7827e !important; color: #464261; }
+.programCell-kids { background: #56949f !important; color: #464261; }
+.programCell-news { background: #286983 !important; color: #faf4ed; }
+.programCell-active { background: #f2e9e1 !important; color: #464261; }
+
+.guide-programTextIcon {
+  background: #f2e9e1;
+  color: #464261;
+}
+
+.detailTable th,
+.detailTable td,
+.tblLibraryReport th,
+.tblLibraryReport td {
+  border-color: #dfdad9;
 }
 
 /* Default Cards */
@@ -71,22 +272,41 @@
 
 .defaultCardBackground2 {
   background-color: #907aa9;
-  color: #faf4ed;
+  color: #464261;
 }
 
 .defaultCardBackground3 {
   background-color: #d7827e;
-  color: #faf4ed;
+  color: #464261;
 }
 
 .defaultCardBackground4 {
   background-color: #56949f;
-  color: #faf4ed;
+  color: #464261;
 }
 
 .defaultCardBackground5 {
   background-color: #ea9d34;
-  color: #faf4ed;
+  color: #464261;
+}
+
+/* sliders */
+.MuiSlider-root {
+  color: #d7827e;
+}
+
+.MuiSlider-track {
+  background-color: #d7827e;
+  border-color: #d7827e;
+}
+
+.MuiSlider-rail {
+  background-color: #dfdad9;
+  opacity: 1;
+}
+
+.MuiSlider-thumb {
+  background-color: #d7827e;
 }
 
 /* sliders */
@@ -106,7 +326,7 @@
   background-color: #d7827e;
 }
 
-/* Loading Spinner */
+/* Loading spinner */
 .mdl-spinner__layer-1 {
   border-color: #d7827e;
 }
@@ -121,4 +341,20 @@
 
 .mdl-spinner__layer-4 {
   border-color: #ea9d34;
+}
+
+/* scrollbar */
+:root,
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cecacd #faf4ed;
+}
+
+::-webkit-scrollbar-track-piece {
+  background-color: #fffaf3;
+}
+
+::-webkit-scrollbar-thumb:horizontal,
+::-webkit-scrollbar-thumb:vertical {
+  background: #cecacd;
 }

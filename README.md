@@ -14,19 +14,19 @@
     - Rosé Pine
 
         ```css
-       @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine.css');
+       @import url('https://cdn.jsdelivr.net/gh/rose-pine/rose-pine-jellyfin@main/dist/rose-pine.css');
         ```
 
     - Rosé Pine Moon
 
         ```css
-       @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine-moon.css');
+       @import url('https://cdn.jsdelivr.net/gh/rose-pine/rose-pine-jellyfin@main/dist/rose-pine-moon.css');
         ```
 
     - Rosé Pine Dawn
 
         ```css
-       @import url('https://cdn.jsdelivr.net/gh/hridyansx/rose-pine-jellyfin@main/dist/rose-pine-dawn.css');
+       @import url('https://cdn.jsdelivr.net/gh/rose-pine/rose-pine-jellyfin@main/dist/rose-pine-dawn.css');
         ```
 
 2. Open settings, navigate to Display and paste the CSS into the section called "Custom CSS code"
@@ -37,18 +37,18 @@
 
 ### Rosé Pine
 
-<img width="512" alt="Rosé Pine with Jellyfin" src="https://raw.githubusercontent.com/hridyansx/rose-pine-jellyfin/main/assets/rosepinejellyfin1.jpg" />
-<img width="512" alt="Rosé Pine with Jellyfin" src="https://raw.githubusercontent.com/hridyansx/rose-pine-jellyfin/main/assets/rosepinejellyfin2.jpg" />
+<img width="512" alt="Rosé Pine with Jellyfin" src="https://raw.githubusercontent.com/rose-pine/rose-pine-jellyfin/main/assets/rosepinejellyfin1.jpg" />
+<img width="512" alt="Rosé Pine with Jellyfin" src="https://raw.githubusercontent.com/rose-pine/rose-pine-jellyfin/main/assets/rosepinejellyfin2.jpg" />
 
 ### Rosé Pine Moon
 
-<img width="512" alt="Rosé Pine Moon with Jellyfin" src="https://raw.githubusercontent.com/hridyansx/rose-pine-jellyfin/main/assets/rosepinemoonjellyfin1.jpg" />
-<img width="512" alt="Rosé Pine Moon with Jellyfin" src="https://raw.githubusercontent.com/hridyansx/rose-pine-jellyfin/main/assets/rosepinemoonjellyfin2.jpg" />
+<img width="512" alt="Rosé Pine Moon with Jellyfin" src="https://raw.githubusercontent.com/rose-pine/rose-pine-jellyfin/main/assets/rosepinemoonjellyfin1.jpg" />
+<img width="512" alt="Rosé Pine Moon with Jellyfin" src="https://raw.githubusercontent.com/rose-pine/rose-pine-jellyfin/main/assets/rosepinemoonjellyfin2.jpg" />
 
 ### Rosé Pine Dawn
 
-<img width="512" alt="Rosé Pine Dawn with Jellyfin" src="https://raw.githubusercontent.com/hridyansx/rose-pine-jellyfin/main/assets/rosepinedawnjellyfin1.jpg" />
-<img width="512" alt="Rosé Pine Dawn with Jellyfin" src="https://raw.githubusercontent.com/hridyansx/rose-pine-jellyfin/main/assets/rosepinedawnjellyfin2.jpg" />
+<img width="512" alt="Rosé Pine Dawn with Jellyfin" src="https://raw.githubusercontent.com/rose-pine/rose-pine-jellyfin/main/assets/rosepinedawnjellyfin1.jpg" />
+<img width="512" alt="Rosé Pine Dawn with Jellyfin" src="https://raw.githubusercontent.com/rose-pine/rose-pine-jellyfin/main/assets/rosepinedawnjellyfin2.jpg" />
 
 ## Thanks to
 
